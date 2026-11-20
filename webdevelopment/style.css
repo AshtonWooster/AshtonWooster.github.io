@@ -1,6 +1,6 @@
 /* 
   Ashton Wooster
-  11/17/26
+  11/19/26
   Style CSS sheet
 
   Pseudo Classes used for: a element hover, first letter size increase, and indentations.
@@ -306,5 +306,44 @@ form button {
 
     justify-content: center;
     justify-items: center;
+  }
+}
+
+table {
+  border: 2px solid #071231;
+  border-collapse: collapse;
+
+  justify-self: safe center;
+}
+
+caption {
+  font-style: italic;
+  font-weight: bold;
+}
+
+tbody {
+  border: 2px solid #071231;
+}
+
+td {
+  min-width: 140px;
+  padding: 10px;
+}
+
+/* Makes every other row lighter in color */
+tbody tr:nth-child(odd) {
+  background-color:#a6b7fa;
+}
+
+@media (max-width: 700px) {
+  td {
+    min-width: 100px;
+    padding: 5px;
+  }
+
+  /* Scrolls left to right on small screens */
+  .LinksTable {
+    overflow-x: auto;
+    overflow-y: hidden;
   }
 }
