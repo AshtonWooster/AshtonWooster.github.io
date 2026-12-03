@@ -347,3 +347,32 @@ tbody tr:nth-child(odd) {
     overflow-y: hidden;
   }
 }
+
+/* Email and Phone animations */
+@keyframes FooterHover {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes FooterUnHover {
+  0% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.FooterImage {
+  animation: FooterUnHover 0.2s both ease-out;
+}
+
+.FooterImage:hover {
+  animation: FooterHover 0.2s both ease-out;
+}
