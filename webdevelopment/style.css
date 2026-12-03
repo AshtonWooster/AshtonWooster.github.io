@@ -1,23 +1,33 @@
 /* 
   Ashton Wooster
-  11/19/26
+  12/3/2026
   Style CSS sheet
 
   Pseudo Classes used for: a element hover, first letter size increase, and indentations.
   Drop Down menu is styled 
 */
 
+
+/* Custom font from Google Fonts applied to site */
 h1 {
+  font-family: "PT Serif Caption";
   color: #071231;
   font-size: 32px;
+
+  /* Custom styles for all <h1> elements */
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 15px #071231;
 }
 
 h2 {
+  font-family: "PT Serif Caption";
   color: #071231;
   font-size: 24px;
+  letter-spacing: 1px;
 }
 
 p {
+  font-family: "PT Serif Caption";
   color: #071231;
   font-size: 16px;
 }
@@ -375,4 +385,16 @@ tbody tr:nth-child(odd) {
 
 .FooterImage:hover {
   animation: FooterHover 0.2s both ease-out;
+}
+
+.pt-serif-caption-regular {
+  font-family: "PT Serif Caption", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt-serif-caption-regular-italic {
+  font-family: "PT Serif Caption", serif;
+  font-weight: 400;
+  font-style: italic;
 }
