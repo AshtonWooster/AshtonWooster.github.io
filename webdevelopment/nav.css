@@ -4,36 +4,88 @@
   Nav CSS sheet
 */
 
-h1 {
-  color: #071231;
-  font-size: 32px;
-}
-
-h2 {
-  color: #071231;
-  font-size: 24px;
-}
-
-p {
-  color: #071231;
-  font-size: 16px;
-}
-
+/* To keep the logo on the left, nav in middle, and signature on right */
 header {
   display: flex;
   flex-direction: row;
   gap: 20px;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
+  padding: 10px 20px;
 }
 
-ul {
+.Logo img {
+  width: 50px;
+  display: block;
+}
+
+nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.Signature {
+  font-weight: bold;
+  margin: 0;
+  font-size: 20px;
+  white-space: nowrap;
+
+  text-shadow: 2px 2px 15px #071231;
+}
+
+/* Hide Hamburger icon */
+.Hamburger {
+  display: none;
+
+  width: 50px;
+  height: 50px;
+}
+
+.Hamburger img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+}
+
+/* Show on mobile view, hide the navigation menu */
+@media (max-width: 1150px) {
+  .Signature {
+    display: none;
+  }
+ 
+  .Hamburger {
+    display: block;
+  }
+
+  nav {
+    display: none;
+  }
+}
+
+header ul {
   display: flex;
   flex-direction: row;
   list-style-type: none;
   gap: 20px;
   justify-content: center;
   padding-left: 10px;
+}
+
+header h1 {
+  color: #071231;
+  font-size: 32px;
+}
+
+header h2 {
+  color: #071231;
+  font-size: 24px;
+}
+
+header p {
+  color: #071231;
+  font-size: 16px;
 }
 
 a {
@@ -94,20 +146,4 @@ nav ul > li ul {
 /* Pseudo Class here */
 nav > ul > li:hover > ul {
   display: block;
-}
-
-/* Hamburger icon */
-.Hamburger {
-  width: 50px;
-  display: none;
-}
-
-@media (max-width: 1000px) {
-  .Hamburger {
-    display: block;
-  }
-
-  nav ul {
-    display: none;
-  }
 }
