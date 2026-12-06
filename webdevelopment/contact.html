@@ -19,7 +19,14 @@
 
 <body>
   <header>
-    <img src="media/logo.png" alt="Site Logo">
+    <!-- Logo links back to home page -->
+    <a href="index.html" class="Logo">
+      <img src="media/logo.png" alt="Site Logo">
+    </a>
+
+    <!-- Input for hamburger nav -->
+    <input type="checkbox" id="hamburger-button">
+
     <!-- Navigation is here -->
     <nav>
       <ul>
@@ -43,7 +50,14 @@
         <li><a href="contact.html">Contact Me</a></li>
       </ul>
     </nav>
-    <p>Ashton Wooster</p>
+
+    <!-- Site Signature -->
+    <p class="Signature">Ashton Wooster</p>
+
+    <!-- Hamburger Navigation for Mobile -->
+    <label class="Hamburger" for="hamburger-button">
+      <img src="media/hamburger.png" alt="Hamburger Nav">
+    </label>
   </header>
   <!-- New Content is here -->
   <h1>Contact Me</h1>

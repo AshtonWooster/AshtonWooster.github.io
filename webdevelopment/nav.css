@@ -12,6 +12,8 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
+
+  position: relative;
 }
 
 .Logo img {
@@ -49,22 +51,11 @@ nav {
   height: 100%;
 }
 
-/* Show on mobile view, hide the navigation menu */
-@media (max-width: 1150px) {
-  .Signature {
-    display: none;
-  }
- 
-  .Hamburger {
-    display: block;
-  }
-
-  nav {
-    display: none;
-  }
+#hamburger-button {
+  display: none;
 }
 
-header ul {
+header > nav > ul {
   display: flex;
   flex-direction: row;
   list-style-type: none;
@@ -146,4 +137,73 @@ nav ul > li ul {
 /* Pseudo Class here */
 nav > ul > li:hover > ul {
   display: block;
+}
+
+/* Show on mobile view, hide the navigation menu */
+@media (max-width: 1150px) {
+  .Signature {
+    display: none;
+  }
+ 
+  .Hamburger {
+    display: block;
+    cursor: pointer;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 200px;
+    z-index: 100;
+  }
+
+  /* Show nav menu when hamburger is clicked */
+  #hamburger-button:checked ~ nav {
+    display:block;
+  }
+
+  nav > ul {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    gap: 0;
+  }
+
+  nav > ul > li {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+  }
+
+  nav ul > li ul {
+    position: static;
+    width: 100%;
+    display: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  nav ul > li:hover > ul {
+    display: block;
+  }
+
+  nav ul > li:focus-within > ul {
+    display: block;
+  }
+
+  nav ul li ul li {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  header > nav > ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0;
+  }
 }
