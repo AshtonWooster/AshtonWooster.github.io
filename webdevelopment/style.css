@@ -275,9 +275,12 @@ form button {
   grid-template-columns: auto 1fr;
   grid-template-rows: auto auto;
   column-gap: 20px;
-  row-gap: 20px;
+  row-gap: 0px;
 
   align-items: top;
+
+  border-bottom: 2px solid #071231;
+  margin-bottom: 10px;
 }
 
 /* Bolded title */
