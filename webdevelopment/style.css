@@ -103,8 +103,8 @@ li:hover {
 
 .Profile {
   display: grid;
-  grid-template-columns: auto auto;
-  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: 1fr 45px;
   column-gap: 10px;
   margin: 10px;
 }
@@ -118,41 +118,61 @@ li:hover {
 }
 
 .AboutInfo video {
+  display: block;
   border-radius: 8px;
   border: 3px solid #071231;
+  width: 80%;
 
-  justify-self: right;
+  justify-self: center;
+  align-self: center;
 }
 
 .AboutInfo {
-  display: grid;
-  grid-template-columns: auto auto;
-  grid-template-rows: auto auto;
+  display: column;
   column-gap: 10px;
   margin: 15px;
+  justify-content: center;
 }
 
 .AboutInfo ul {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  width: 100%;
+  list-style-type: none;
+  justify-self: center;
+  justify-content: center;
+}
+
+.AboutInfo ul li {
+  padding-left: 40px;
 }
 
 @media (max-width: 700px) {
   .Profile {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: auto auto;
+    grid-template-rows: 1fr;
     column-gap: 0px;
   }
+
   .AboutInfo {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: auto auto;
+    grid-template-rows: 1fr;
     column-gap: 0px;
   }
+
+  .AboutInfo ul {
+    justify-self: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
   .AboutInfo ul li {
     align-self: center;
   }
+
   .AboutInfo video {
     justify-self: center;
   }
