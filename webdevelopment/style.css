@@ -306,10 +306,12 @@ form button {
   justify-self: center;
 }
 
-.CareerRoles summary {
+.CareerRoles h5 {
   font-style: italic;
+  font-size: 15px;
   
-  padding-bottom: 5px;
+  padding-bottom: 0px;
+  margin-bottom: 4px;
 
   justify-self: left;
 }
